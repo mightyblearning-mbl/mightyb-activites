@@ -8020,5 +8020,104 @@
     "course": "6th Grade English",
     "unit": "Unit 7: Multimedia Inquiry Capstone and Portfolio",
     "engine": "quest"
+  },
+  "g2-antonyms": {
+    "file": "g2-antonyms.html",
+    "title": "Antonyms: Opposite Park",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-searching-for-synonyms": {
+    "file": "g2-searching-for-synonyms.html",
+    "title": "Searching for Synonyms: Synonym Search",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-contractions-with-not": {
+    "file": "g2-contractions-with-not.html",
+    "title": "Contractions with Not: Snowy Lookout",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-contractions": {
+    "file": "g3-contractions.html",
+    "title": "Contractions: Contraction Express",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-long-o-vowel-teams": {
+    "file": "g2-long-o-vowel-teams.html",
+    "title": "Long O Vowel Teams: oa, ow, oe: Long O Harbor",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-long-vowel-team-e": {
+    "file": "g2-long-vowel-team-e.html",
+    "title": "Long E Vowel Teams: ee, ea: Long E Garden",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-r-controlled-vowels-2-syllable": {
+    "file": "g3-r-controlled-vowels-2-syllable.html",
+    "title": "R-Controlled Vowels: 2-Syllable Words: R-Power Railway",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-two-step-word-problems-same-operation": {
+    "file": "g2-two-step-word-problems-same-operation.html",
+    "title": "Two-Step Word Problems: Same Operation (2.OA.A.1): Two-Step Trail",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-two-step-word-problems-different-operation": {
+    "file": "g2-two-step-word-problems-different-operation.html",
+    "title": "Two-Step Word Problems: Different Operations (2.OA.A.1): Two-Step Tower",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-chicago-fire-adjectives": {
+    "file": "g4-chicago-fire-adjectives.html",
+    "title": "I Survived the Great Chicago Fire: Adjectives: Rebuild Chicago",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-i-survived-chicago-fire-comprehension": {
+    "file": "novel-i-survived-chicago-fire-comprehension.html",
+    "title": "I Survived the Great Chicago Fire, 1871: Comprehension: Chicago Fire Express",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
   }
 }
