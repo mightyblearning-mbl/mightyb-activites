@@ -1408,7 +1408,7 @@
   },
   "alg2-4-8-compound-interest": {
     "file": "alg2-4-8-compound-interest.html",
-    "title": "4.8 Compound Interest: Dragon&#x27;s Hoard",
+    "title": "4.8 Compound Interest: Treasure Vault",
     "kind": "lesson",
     "questions": 13,
     "course": "Algebra 2",
@@ -2560,7 +2560,7 @@
   },
   "math6-5-2-order-of-operations": {
     "file": "math6-5-2-order-of-operations.html",
-    "title": "5.2 Order of Operations: Potion Order",
+    "title": "5.2 Order of Operations: Recipe Order",
     "kind": "lesson",
     "questions": 14,
     "course": "6th Grade Math",
