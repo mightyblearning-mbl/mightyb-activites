@@ -8119,5 +8119,2480 @@
     "course": "4th Grade Language Arts",
     "unit": "",
     "engine": "quest"
+  },
+  "g2-prefix-complete-the-sentence": {
+    "file": "g2-prefix-complete-the-sentence.html",
+    "title": "Prefixes: Complete the Sentence: Prefix Escape",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-three-digit-addition-number-line": {
+    "file": "g2-three-digit-addition-number-line.html",
+    "title": "Three-Digit Addition on a Number Line: Jump Addition",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-three-digit-subtraction-number-line": {
+    "file": "g2-three-digit-subtraction-number-line.html",
+    "title": "Three-Digit Subtraction on a Number Line: Jump Subtraction",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-silent-letters-kn-wr-gn-mb": {
+    "file": "g2-silent-letters-kn-wr-gn-mb.html",
+    "title": "Silent Letters: kn, wr, gn, mb: Shh! Silent Letters",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-main-idea-and-details": {
+    "file": "g2-main-idea-and-details.html",
+    "title": "Main Idea and Details (RI.2.2): Main Idea Sky",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-r-controlled-vowels-spell-it": {
+    "file": "g2-r-controlled-vowels-spell-it.html",
+    "title": "R-Controlled Vowels: Spell It!: R-Word Railroad",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-subtracting-100": {
+    "file": "g2-subtracting-100.html",
+    "title": "Subtracting 100 (2.NBT.B.8): 100 Less Tower",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-suffixes-s-er-ing-ed": {
+    "file": "g2-suffixes-s-er-ing-ed.html",
+    "title": "Suffixes -s, -er, -ing, -ed: Ending Trail",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-first-next-then-last": {
+    "file": "g2-first-next-then-last.html",
+    "title": "Classroom Concepts: First, Next, Then and Last: Step by Step",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-understanding-similes-set-3": {
+    "file": "g2-understanding-similes-set-3.html",
+    "title": "Understanding Similes (Set 3): Simile Sky",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-coins-2": {
+    "file": "g2-coins-2.html",
+    "title": "Coins 2: Coin Tower",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-multiplication-facts-winter": {
+    "file": "g3-multiplication-facts-winter.html",
+    "title": "Multiplication Facts: Winter: Snowball Facts",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-multiplication-facts-practice": {
+    "file": "g3-multiplication-facts-practice.html",
+    "title": "Multiplication Facts Practice: Fact Express",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-suffixes-ful-less-ly-y": {
+    "file": "g3-suffixes-ful-less-ly-y.html",
+    "title": "Suffixes -ful, -less, -ly, -y: Suffix Escape",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-syllabication-silent-e": {
+    "file": "g3-syllabication-silent-e.html",
+    "title": "Syllabication: Multi-Syllable Silent E Words: Syllable Tower",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-map-skills-cardinal-directions": {
+    "file": "g3-map-skills-cardinal-directions.html",
+    "title": "Map Skills: North, South, East, West: Direction Quest",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-long-division-4-digit-quotients": {
+    "file": "g4-long-division-4-digit-quotients.html",
+    "title": "Step by Step Long Division (4-Digit Dividends and 4-Digit Quotients): Division Tower",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "4th Grade Math",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-1": {
+    "file": "novel-frindle-ch-1.html",
+    "title": "Frindle: Chapter 1 (Nick)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-2": {
+    "file": "novel-frindle-ch-2.html",
+    "title": "Frindle: Chapter 2 (Mrs. Granger)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-3": {
+    "file": "novel-frindle-ch-3.html",
+    "title": "Frindle: Chapter 3 (The Question)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-4": {
+    "file": "novel-frindle-ch-4.html",
+    "title": "Frindle: Chapter 4 (Word Detective)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-5": {
+    "file": "novel-frindle-ch-5.html",
+    "title": "Frindle: Chapter 5 (The Report)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-6": {
+    "file": "novel-frindle-ch-6.html",
+    "title": "Frindle: Chapter 6 (The Big Idea)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-7": {
+    "file": "novel-frindle-ch-7.html",
+    "title": "Frindle: Chapter 7 (Word Wars)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-8": {
+    "file": "novel-frindle-ch-8.html",
+    "title": "Frindle: Chapter 8 (Mightier than the Sword)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-9": {
+    "file": "novel-frindle-ch-9.html",
+    "title": "Frindle: Chapter 9 (Chess)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-10": {
+    "file": "novel-frindle-ch-10.html",
+    "title": "Frindle: Chapter 10 (Freedom of the Press)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-11": {
+    "file": "novel-frindle-ch-11.html",
+    "title": "Frindle: Chapter 11 (Extra! Extra! Read All About It!)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-12": {
+    "file": "novel-frindle-ch-12.html",
+    "title": "Frindle: Chapter 12 (Airwaves)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-13": {
+    "file": "novel-frindle-ch-13.html",
+    "title": "Frindle: Chapter 13 (Ripples)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-14": {
+    "file": "novel-frindle-ch-14.html",
+    "title": "Frindle: Chapter 14 (Inside Nick)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-frindle-ch-15": {
+    "file": "novel-frindle-ch-15.html",
+    "title": "Frindle: Chapter 15 (And the Winner Is...)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-1": {
+    "file": "novel-city-of-ember-ch-1.html",
+    "title": "The City of Ember: Chapter 1 (Assignment Day)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-2": {
+    "file": "novel-city-of-ember-ch-2.html",
+    "title": "The City of Ember: Chapter 2 (The Messenger)",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-3-4": {
+    "file": "novel-city-of-ember-ch-3-4.html",
+    "title": "The City of Ember: Chapters 3–4",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-money-recognition-coins": {
+    "file": "g2-money-recognition-coins.html",
+    "title": "Money Recognition: Coins: Coin Museum",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-coins": {
+    "file": "g2-coins.html",
+    "title": "Coins: Bank Board",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-counting-money": {
+    "file": "g2-counting-money.html",
+    "title": "Counting Money: Money Express",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-counting-money-coins-dollars": {
+    "file": "g2-counting-money-coins-dollars.html",
+    "title": "Counting Money with Coins and Dollars: Money Tower",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-are-air-spelling-patterns": {
+    "file": "g2-are-air-spelling-patterns.html",
+    "title": "ARE and AIR Spelling Patterns: Word Fair",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-animal-reading-comprehension-set-2": {
+    "file": "g2-animal-reading-comprehension-set-2.html",
+    "title": "Animal Reading Comprehension (Set 2): Animal Reading",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-tornadoes": {
+    "file": "g2-tornadoes.html",
+    "title": "Tornadoes: Tornado Tower",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-summarizing": {
+    "file": "g2-summarizing.html",
+    "title": "2nd and 3rd Grade Summarizing: Summary Stars",
+    "kind": "lesson",
+    "questions": 10,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-function-tables": {
+    "file": "g3-function-tables.html",
+    "title": "Function Tables: Rule Machine",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-composing-descriptive-expository-texts": {
+    "file": "g3-composing-descriptive-expository-texts.html",
+    "title": "Composing Descriptive and Expository Texts: Writer's Workshop",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-telling-time-spring-day": {
+    "file": "g2-telling-time-spring-day.html",
+    "title": "Telling Time: Spring Clock Walk",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-telling-time-5-minutes": {
+    "file": "g2-telling-time-5-minutes.html",
+    "title": "Telling Time to the 5 Minutes: Clock Express",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-what-time-is-it": {
+    "file": "g2-what-time-is-it.html",
+    "title": "What Time Is It? Hour, Half Hour, Minute: Time Tower",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-measuring-length-nearest-inch": {
+    "file": "g2-measuring-length-nearest-inch.html",
+    "title": "Measuring Length to the Nearest Inch: Inch Escape",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-measurement-nearest-inch": {
+    "file": "g2-measurement-nearest-inch.html",
+    "title": "Measurement: Nearest Inch: Inch Stars",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-measuring-nearest-centimeter": {
+    "file": "g2-measuring-nearest-centimeter.html",
+    "title": "Spring Measuring to the Nearest Centimeter: Centimeter Lab",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-comparing-lengths": {
+    "file": "g2-comparing-lengths.html",
+    "title": "Comparing Lengths (2.MD.4): Length Tower",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-fractions-of-a-set": {
+    "file": "g3-fractions-of-a-set.html",
+    "title": "Identifying Fractions of a Set: Fraction Sets",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-fractions": {
+    "file": "g3-fractions.html",
+    "title": "Fractions: Fraction Escape",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-fractions-non-partitioned-number-line": {
+    "file": "g3-fractions-non-partitioned-number-line.html",
+    "title": "Fractions on a Non-Partitioned Number Line: Fraction Line",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-coloring-fractions": {
+    "file": "g3-coloring-fractions.html",
+    "title": "Coloring Fractions: Fraction Colors",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-identifying-fractions": {
+    "file": "g3-identifying-fractions.html",
+    "title": "Identifying Fractions: Fraction Finder",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-acute-obtuse-right-angles": {
+    "file": "g3-acute-obtuse-right-angles.html",
+    "title": "Identifying Acute, Obtuse and Right Angles: Angle Tower",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-winter-reading-compound-words": {
+    "file": "g2-winter-reading-compound-words.html",
+    "title": "Winter Reading: Compound Words: Snowflake Stars",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-polar-bears-synonyms-antonyms": {
+    "file": "g2-polar-bears-synonyms-antonyms.html",
+    "title": "All About Polar Bears: Synonyms and Antonyms: Arctic Escape",
+    "kind": "lesson",
+    "questions": 30,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-the-ocean-reading-comprehension": {
+    "file": "g2-the-ocean-reading-comprehension.html",
+    "title": "The Ocean: Reading Comprehension: Ocean Express",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-predicting-what-will-happen-next": {
+    "file": "g2-predicting-what-will-happen-next.html",
+    "title": "Predicting What Will Happen Next: Clue Board",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-identifying-point-of-view": {
+    "file": "g3-identifying-point-of-view.html",
+    "title": "Identifying the Point of View: Viewpoint Tower",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-digital-poetry-book": {
+    "file": "g3-digital-poetry-book.html",
+    "title": "Digital Poetry Book: Poetry Elements: Poetry Stars",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-1-2": {
+    "file": "novel-fever-1793-ch-1-2.html",
+    "title": "Fever 1793: Chapters 1–2",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-3-4": {
+    "file": "novel-fever-1793-ch-3-4.html",
+    "title": "Fever 1793: Chapters 3–4",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-5-6": {
+    "file": "novel-fever-1793-ch-5-6.html",
+    "title": "Fever 1793: Chapters 5–6",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-7-8": {
+    "file": "novel-fever-1793-ch-7-8.html",
+    "title": "Fever 1793: Chapters 7–8",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-9-10": {
+    "file": "novel-fever-1793-ch-9-10.html",
+    "title": "Fever 1793: Chapters 9–10",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-11-12": {
+    "file": "novel-fever-1793-ch-11-12.html",
+    "title": "Fever 1793: Chapters 11–12",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-13-14": {
+    "file": "novel-fever-1793-ch-13-14.html",
+    "title": "Fever 1793: Chapters 13–14",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-15-16": {
+    "file": "novel-fever-1793-ch-15-16.html",
+    "title": "Fever 1793: Chapters 15–16",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-17-18": {
+    "file": "novel-fever-1793-ch-17-18.html",
+    "title": "Fever 1793: Chapters 17–18",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-19-20": {
+    "file": "novel-fever-1793-ch-19-20.html",
+    "title": "Fever 1793: Chapters 19–20",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-21-22": {
+    "file": "novel-fever-1793-ch-21-22.html",
+    "title": "Fever 1793: Chapters 21–22",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-23-24": {
+    "file": "novel-fever-1793-ch-23-24.html",
+    "title": "Fever 1793: Chapters 23–24",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-25-26": {
+    "file": "novel-fever-1793-ch-25-26.html",
+    "title": "Fever 1793: Chapters 25–26",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-27-28": {
+    "file": "novel-fever-1793-ch-27-28.html",
+    "title": "Fever 1793: Chapters 27–28",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-fever-1793-ch-29-epilogue": {
+    "file": "novel-fever-1793-ch-29-epilogue.html",
+    "title": "Fever 1793: Chapter 29 and Epilogue",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "7th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-measuring-length-with-a-ruler": {
+    "file": "g2-measuring-length-with-a-ruler.html",
+    "title": "Measuring Length with a Ruler: Ruler Express",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-measuring-inches-centimeters": {
+    "file": "g3-measuring-inches-centimeters.html",
+    "title": "Measuring in Inches and Centimeters: Measure Escape",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-fractions-equal-parts": {
+    "file": "g2-fractions-equal-parts.html",
+    "title": "Fractions: Equal Parts of a Whole: Fair Shares",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-polygon-or-not": {
+    "file": "g2-polygon-or-not.html",
+    "title": "Geometry Sort: Polygon or Not a Polygon: Shape Tower",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-polygons-quadrilaterals": {
+    "file": "g3-polygons-quadrilaterals.html",
+    "title": "Polygons and Quadrilaterals: Shape Galaxy",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-3d-shapes": {
+    "file": "g2-3d-shapes.html",
+    "title": "3D Shapes: Shape Hunt",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-real-life-3d-shapes": {
+    "file": "g3-real-life-3d-shapes.html",
+    "title": "Real Life 3D Shapes and Attributes: Solid Escape",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-indian-ocean-reading": {
+    "file": "g2-indian-ocean-reading.html",
+    "title": "Indian Ocean: A Reading Passage: Ocean Voyage",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-thunderstorms": {
+    "file": "g2-thunderstorms.html",
+    "title": "Thunderstorms: Reading Passage: Storm Escape",
+    "kind": "lesson",
+    "questions": 36,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-homophones": {
+    "file": "g3-homophones.html",
+    "title": "Homophones: Homophone Express",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-root-word-clues": {
+    "file": "g3-root-word-clues.html",
+    "title": "Root Word Clues and Meanings: Root Tower",
+    "kind": "lesson",
+    "questions": 31,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-idioms": {
+    "file": "g3-idioms.html",
+    "title": "Idioms: Idiom Island",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-estimate-mass-volume": {
+    "file": "g3-estimate-mass-volume.html",
+    "title": "Estimate Mass and Volume: Scale Stars",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-picture-graphs-winter": {
+    "file": "g3-picture-graphs-winter.html",
+    "title": "Picture Graphs: Winter Theme: Snowflake Graphs",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-bar-graphs-line-plots": {
+    "file": "g3-bar-graphs-line-plots.html",
+    "title": "Bar Graphs and Line Plots: Data Tower",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-math-review": {
+    "file": "g3-math-review.html",
+    "title": "3rd Grade Math Review: Review Express",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-math-review-beach": {
+    "file": "g3-math-review-beach.html",
+    "title": "3rd Grade Math Review: Beach: Beach Review",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-01-02": {
+    "file": "novel-whipping-boy-ch-01-02.html",
+    "title": "The Whipping Boy: Chapters 1–2",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-03-04": {
+    "file": "novel-whipping-boy-ch-03-04.html",
+    "title": "The Whipping Boy: Chapters 3–4",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-05-06": {
+    "file": "novel-whipping-boy-ch-05-06.html",
+    "title": "The Whipping Boy: Chapters 5–6",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-07-08": {
+    "file": "novel-whipping-boy-ch-07-08.html",
+    "title": "The Whipping Boy: Chapters 7–8",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-09-10": {
+    "file": "novel-whipping-boy-ch-09-10.html",
+    "title": "The Whipping Boy: Chapters 9–10",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-11-12": {
+    "file": "novel-whipping-boy-ch-11-12.html",
+    "title": "The Whipping Boy: Chapters 11–12",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-13-14": {
+    "file": "novel-whipping-boy-ch-13-14.html",
+    "title": "The Whipping Boy: Chapters 13–14",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-15-16": {
+    "file": "novel-whipping-boy-ch-15-16.html",
+    "title": "The Whipping Boy: Chapters 15–16",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-17-18": {
+    "file": "novel-whipping-boy-ch-17-18.html",
+    "title": "The Whipping Boy: Chapters 17–18",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-whipping-boy-ch-19-20": {
+    "file": "novel-whipping-boy-ch-19-20.html",
+    "title": "The Whipping Boy: Chapters 19–20",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-01": {
+    "file": "novel-sarah-plain-and-tall-ch-01.html",
+    "title": "Sarah, Plain and Tall: Chapter 1",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-02": {
+    "file": "novel-sarah-plain-and-tall-ch-02.html",
+    "title": "Sarah, Plain and Tall: Chapter 2",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-03": {
+    "file": "novel-sarah-plain-and-tall-ch-03.html",
+    "title": "Sarah, Plain and Tall: Chapter 3",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-04": {
+    "file": "novel-sarah-plain-and-tall-ch-04.html",
+    "title": "Sarah, Plain and Tall: Chapter 4",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-05": {
+    "file": "novel-sarah-plain-and-tall-ch-05.html",
+    "title": "Sarah, Plain and Tall: Chapter 5",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-06": {
+    "file": "novel-sarah-plain-and-tall-ch-06.html",
+    "title": "Sarah, Plain and Tall: Chapter 6",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-07": {
+    "file": "novel-sarah-plain-and-tall-ch-07.html",
+    "title": "Sarah, Plain and Tall: Chapter 7",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-08": {
+    "file": "novel-sarah-plain-and-tall-ch-08.html",
+    "title": "Sarah, Plain and Tall: Chapter 8",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-sarah-plain-and-tall-ch-09": {
+    "file": "novel-sarah-plain-and-tall-ch-09.html",
+    "title": "Sarah, Plain and Tall: Chapter 9",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-freeze-pop-subtraction": {
+    "file": "g1-freeze-pop-subtraction.html",
+    "title": "Freeze Pops: Summer Subtraction Within 10: Freeze Pop Subtract",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-closed-syllables": {
+    "file": "g1-closed-syllables.html",
+    "title": "Feed Me: Closed Syllable Words",
+    "kind": "lesson",
+    "questions": 36,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-ch-tch": {
+    "file": "g1-ch-tch.html",
+    "title": "ch and tch Ending Digraphs: Catch Express",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-subtraction-crossing-out": {
+    "file": "g1-subtraction-crossing-out.html",
+    "title": "Subtraction Word Problems: Crossing Out Pictures to 20: Cross-Out Tower",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-long-a-silent-e": {
+    "file": "g1-long-a-silent-e.html",
+    "title": "Long A with Silent E (a_e) Spelling: Silent E Stars",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-word-problems-within-20": {
+    "file": "g1-word-problems-within-20.html",
+    "title": "Addition and Subtraction Word Problems Within 20: Story Escape",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-number-line-word-problems": {
+    "file": "g1-number-line-word-problems.html",
+    "title": "Word Problems Using a Number Line up to 20: Number Line Express",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-addition-subtraction-related": {
+    "file": "g1-addition-subtraction-related.html",
+    "title": "Comparing Addition and Subtraction (1.OA.B.4): Fact Family Farm",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-balanced-equations": {
+    "file": "g1-balanced-equations.html",
+    "title": "Balanced Equations: Addition and Subtraction to 20: Balance Tower",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-telling-time-hour": {
+    "file": "g1-telling-time-hour.html",
+    "title": "Telling Time to the Hour: Hour Stars",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-missing-numbers-football": {
+    "file": "g1-missing-numbers-football.html",
+    "title": "Missing Numbers: Football Theme: Touchdown Numbers",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-skip-count-2s": {
+    "file": "g1-skip-count-2s.html",
+    "title": "Skip Counting by 2s to 24: Ladybug Theme: Ladybug Twos",
+    "kind": "lesson",
+    "questions": 30,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-skip-count-5s": {
+    "file": "g1-skip-count-5s.html",
+    "title": "Skip Counting by 5s to 60: Ladybug Theme: Ladybug Fives",
+    "kind": "lesson",
+    "questions": 30,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-skip-count-10s": {
+    "file": "g1-skip-count-10s.html",
+    "title": "Skip Counting by 10s to 120: Ladybug Theme: Ladybug Tens",
+    "kind": "lesson",
+    "questions": 30,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-skip-count-table": {
+    "file": "g1-skip-count-table.html",
+    "title": "Skip Counting Table by 2, 5 and 10: Farm: Farm Counting",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-coin-names-values": {
+    "file": "g1-coin-names-values.html",
+    "title": "Identify Names and Values of Coins: Coin Vault",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-naming-coins": {
+    "file": "g1-naming-coins.html",
+    "title": "Naming Coins: Coin Names",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-money-match": {
+    "file": "g1-money-match.html",
+    "title": "Money Match: Counting Coins",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-root-words-ing": {
+    "file": "g1-root-words-ing.html",
+    "title": "Root Words Ending with -ing (L.1.4.c): ING Tower",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-tens-ones-puzzle": {
+    "file": "g1-tens-ones-puzzle.html",
+    "title": "Place Value: Tens and Ones Puzzle: Place Value Puzzle",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-name-tens-ones": {
+    "file": "g1-name-tens-ones.html",
+    "title": "Name Tens and Ones: Tens & Ones Express",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-irregular-plurals": {
+    "file": "g1-irregular-plurals.html",
+    "title": "Irregular Plural Nouns (L.1.1.b): Plural Stars",
+    "kind": "lesson",
+    "questions": 31,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-ar-spelling": {
+    "file": "g1-ar-spelling.html",
+    "title": "ar Spelling: Star Spellers",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-er-words": {
+    "file": "g1-er-words.html",
+    "title": "er Words: Fern Escape",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-compare-two-digit": {
+    "file": "g1-compare-two-digit.html",
+    "title": "Comparing Two-Digit Numbers (1.NBT.B.3): Compare Tower",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-plant-needs": {
+    "file": "g1-plant-needs.html",
+    "title": "Plant Needs: Reading Comprehension: Plant Path",
+    "kind": "lesson",
+    "questions": 36,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-consonant-le": {
+    "file": "g1-consonant-le.html",
+    "title": "Final Stable Syllables: Consonant-le: C-LE Stars",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-2d-shape-attributes": {
+    "file": "g1-2d-shape-attributes.html",
+    "title": "2D Shape Attributes: Shape Escape",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1-equal-shares": {
+    "file": "g1-equal-shares.html",
+    "title": "Fractions: Equal Shares (1.G.A.3)",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-counting-bears-1-5": {
+    "file": "k-counting-bears-1-5.html",
+    "title": "Counting Bears 1–5: Bear Count",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-count-the-fish-1-5": {
+    "file": "k-count-the-fish-1-5.html",
+    "title": "Help the Fisherman Count the Fish 1–5: Fish Count",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-count-the-bubbles-1-5": {
+    "file": "k-count-the-bubbles-1-5.html",
+    "title": "Let's Count the Bubbles 1–5: Bubble Count",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-bugs-in-the-jar-1-5": {
+    "file": "k-bugs-in-the-jar-1-5.html",
+    "title": "Put the Bugs in the Jar: Counting 1–5: Bug Jar",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-counting-ladybugs": {
+    "file": "k-counting-ladybugs.html",
+    "title": "Counting Ladybugs: Ladybug Count",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-counting-bears-1-5-set-2": {
+    "file": "k-counting-bears-1-5-set-2.html",
+    "title": "Counting Bears 1–5 (Set 2): Bear Express",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-number-5-activities": {
+    "file": "k-number-5-activities.html",
+    "title": "Number 5 Activities: Number 5 Stars",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-spring-counting-to-30": {
+    "file": "k-spring-counting-to-30.html",
+    "title": "Spring Counting 1 to 30",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-counting-to-30-objects": {
+    "file": "k-counting-to-30-objects.html",
+    "title": "Counting to 30 Objects: Count Tower",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-show-number-5": {
+    "file": "k-show-number-5.html",
+    "title": "Show Number 5 in Different Ways: Five Ways",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-addition-ten-frames-winter": {
+    "file": "k-addition-ten-frames-winter.html",
+    "title": "Winter Addition with Ten Frames to 10: Snowy Sums",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-subtraction-0-5-winter-bear": {
+    "file": "k-subtraction-0-5-winter-bear.html",
+    "title": "Subtraction 0–5: Winter Bears: Bear Take-Away",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-l": {
+    "file": "k-letter-l.html",
+    "title": "The Letter L Alphabet Practice: Letter L Express",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-all-about-letter-t": {
+    "file": "k-all-about-letter-t.html",
+    "title": "All About the Letter T: Letter T Tower",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-t-practice": {
+    "file": "k-letter-t-practice.html",
+    "title": "Letter T Practice: Letter T Escape",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-i": {
+    "file": "k-letter-i.html",
+    "title": "Letter I Alphabet Practice: Letter I Stars",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-i-practice": {
+    "file": "k-letter-i-practice.html",
+    "title": "Letter I Practice: Letter I Board",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-u-activities": {
+    "file": "k-letter-u-activities.html",
+    "title": "Letter U Activities: Letter U Tower",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-c-activities": {
+    "file": "k-letter-c-activities.html",
+    "title": "Letter C Alphabet Activities: Letter C Stars",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-all-about-letter-g": {
+    "file": "k-all-about-letter-g.html",
+    "title": "All About the Letter G: Letter G Board",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-g-activities": {
+    "file": "k-letter-g-activities.html",
+    "title": "Letter G Alphabet Activities: Letter G Escape",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-h": {
+    "file": "k-letter-h.html",
+    "title": "Letter H Alphabet Practice: Letter H Tower",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-letter-m-practice": {
+    "file": "k-letter-m-practice.html",
+    "title": "Letter M Practice: Letter M Express",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-sight-word-was": {
+    "file": "k-sight-word-was.html",
+    "title": "Sight Word: was: Word Board",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-sight-word-that": {
+    "file": "k-sight-word-that.html",
+    "title": "Sight Word: that: Word Express",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-learning-the-word-is": {
+    "file": "k-learning-the-word-is.html",
+    "title": "Learning the Word: is: Word Stars",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-color-red-practice": {
+    "file": "k-color-red-practice.html",
+    "title": "Color Red Practice: Color Recognition and Color Words: Red Hunt",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-learn-the-color-red": {
+    "file": "k-learn-the-color-red.html",
+    "title": "Learn About the Color Red: Red Express",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-i-spy-a-color": {
+    "file": "k-i-spy-a-color.html",
+    "title": "I Spy a Color: I Spy Colors",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-circles": {
+    "file": "k-circles.html",
+    "title": "Circles: Circle Stars",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-is-this-a-circle": {
+    "file": "k-is-this-a-circle.html",
+    "title": "Is This a Circle? Yes or No: Circle Check",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-triangle-identification": {
+    "file": "k-triangle-identification.html",
+    "title": "Shape Identification: Triangle: Triangle Tower",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-sorting-triangles": {
+    "file": "k-sorting-triangles.html",
+    "title": "Sorting Objects into Categories: 2D Triangle Shapes: Triangle Sort",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-cvc-short-i": {
+    "file": "k-cvc-short-i.html",
+    "title": "CVC Short i Game: Short i Express",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-beginning-sounds": {
+    "file": "k-beginning-sounds.html",
+    "title": "Beginning Sounds Phonics: First Sounds",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-ending-sounds-pictures": {
+    "file": "k-ending-sounds-pictures.html",
+    "title": "Ending Sounds with Pictures: Last Sounds",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-summer-ending-sounds": {
+    "file": "k-summer-ending-sounds.html",
+    "title": "Summer Ending Sounds: Summer Sounds",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-build-a-sentence-i-like-to": {
+    "file": "k-build-a-sentence-i-like-to.html",
+    "title": "Build a Sentence: I Like To…: Sentence Builder",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-spring-sentence-building": {
+    "file": "k-spring-sentence-building.html",
+    "title": "Spring Sentence Building: Spring Sentences",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-sentence-comprehension-1": {
+    "file": "k-sentence-comprehension-1.html",
+    "title": "Sentence Comprehension 1: Read Tower",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-summer-reading-comprehension": {
+    "file": "k-summer-reading-comprehension.html",
+    "title": "Summer Reading Comprehension",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "k-measurable-attributes": {
+    "file": "k-measurable-attributes.html",
+    "title": "Measurable Attributes (K.MD.A.1): Measure It",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-letter-m-uppercase": {
+    "file": "g1t-letter-m-uppercase.html",
+    "title": "Letter M Uppercase Recognition (Set 1): Letter M Board",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-recognizing-m-s-a": {
+    "file": "g1t-recognizing-m-s-a.html",
+    "title": "Recognizing Letters M, S and A: M S A Express",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-letter-sounds-a-d": {
+    "file": "g1t-letter-sounds-a-d.html",
+    "title": "Letter Sounds A and D: A and D Sounds",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-phonics-c-k": {
+    "file": "g1t-phonics-c-k.html",
+    "title": "Learning to Read with Phonics: C and K: C and K Phonics",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-count-the-fish-to-20": {
+    "file": "g1t-count-the-fish-to-20.html",
+    "title": "Count to 20: Count the Fish: Fish Count",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-ten-frames-1-20": {
+    "file": "g1t-ten-frames-1-20.html",
+    "title": "Ten Frames Counting 1–20: Ten Frame Count",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-short-o-cvc": {
+    "file": "g1t-short-o-cvc.html",
+    "title": "Short o CVC Word Cards: Short o Board",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-cvc-short-u-train": {
+    "file": "g1t-cvc-short-u-train.html",
+    "title": "CVC Words Train: Short u Word Building: Short u Train",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-bunny-hop-addition": {
+    "file": "g1t-bunny-hop-addition.html",
+    "title": "Bunny Hop Addition",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-addition-apple-tree": {
+    "file": "g1t-addition-apple-tree.html",
+    "title": "Addition to 10: Apple Tree",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-addition-spring-weather": {
+    "file": "g1t-addition-spring-weather.html",
+    "title": "Addition up to 10: Spring Weather: Spring Sums",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-frog-addition": {
+    "file": "g1t-frog-addition.html",
+    "title": "Frog Addition up to 10",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-frog-jump-subtraction": {
+    "file": "g1t-frog-jump-subtraction.html",
+    "title": "Frog Jump Subtraction",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-high-frequency-word-up": {
+    "file": "g1t-high-frequency-word-up.html",
+    "title": "High Frequency Word: up: Word Tower",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-sight-word-very": {
+    "file": "g1t-sight-word-very.html",
+    "title": "Sight Word: very: Word Escape",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "Kindergarten",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-bar-graphs": {
+    "file": "g1t-bar-graphs.html",
+    "title": "Interpreting Bar Graphs: Graph Tower",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-maps-reading": {
+    "file": "g1t-maps-reading.html",
+    "title": "Maps Reading Comprehension: Map Quest",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-beginning-l-blends": {
+    "file": "g1t-beginning-l-blends.html",
+    "title": "Beginning L Blends: Find the Word: L Blend Stars",
+    "kind": "lesson",
+    "questions": 35,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g1t-odd-numbers-apples": {
+    "file": "g1t-odd-numbers-apples.html",
+    "title": "Odd Numbers to 10: Apple Theme: Odd Apples",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "1st Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-place-value-to-million": {
+    "file": "g4-place-value-to-million.html",
+    "title": "Review Place Value to One Million: Million Tower",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "4th Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-rounding-whole-numbers": {
+    "file": "g4-rounding-whole-numbers.html",
+    "title": "Review Rounding Whole Numbers: Rounding Escape",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "4th Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-addition-word-problems": {
+    "file": "g4-addition-word-problems.html",
+    "title": "Addition Word Problems: Sum Express",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "4th Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-expanded-notation-4-digit": {
+    "file": "g3-expanded-notation-4-digit.html",
+    "title": "Place Value: Expanded Notation with 4-Digit Numbers: Expanded Stars",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-plural-y-to-i": {
+    "file": "g3-plural-y-to-i.html",
+    "title": "Plural Nouns: Change y to i and Add -es: Plural Escape",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-summer-place-value-forms": {
+    "file": "g2-summer-place-value-forms.html",
+    "title": "Summer Place Value: Number Forms with 3-Digit Numbers",
+    "kind": "lesson",
+    "questions": 37,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-synonyms-antonyms-quiz-show": {
+    "file": "g3-synonyms-antonyms-quiz-show.html",
+    "title": "Synonyms and Antonyms Quiz Show",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-classify-by-attribute": {
+    "file": "g2-classify-by-attribute.html",
+    "title": "Classify by Attribute: Big, Small, Long, Short, Soft and Hard: Sort Squad",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-two-digit-subtraction-garden": {
+    "file": "g2-two-digit-subtraction-garden.html",
+    "title": "2-Digit Subtraction: Create a Vegetable Garden: Garden Subtract",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-subtraction-counting-up": {
+    "file": "g2-subtraction-counting-up.html",
+    "title": "Subtraction to 20: Counting Up Strategy: Count-Up Express",
+    "kind": "lesson",
+    "questions": 41,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-fractions-equal-unequal": {
+    "file": "g2-fractions-equal-unequal.html",
+    "title": "Identifying Fractions: Equal and Unequal Parts: Fair Share Tower",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-picture-graphs-beach": {
+    "file": "g2-picture-graphs-beach.html",
+    "title": "Picture Graphs: Beach Theme: Beach Graphs",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-pictographs": {
+    "file": "g2-pictographs.html",
+    "title": "Picture Graphs: Pictograph Questions",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-fall-bar-picture-graphs": {
+    "file": "g2-fall-bar-picture-graphs.html",
+    "title": "Fall Bar and Picture Graphs (2.MD.10): Fall Graphs",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-measuring-centimeter-ruler": {
+    "file": "g2-measuring-centimeter-ruler.html",
+    "title": "Measuring with a Centimeter Ruler: Centimeter Escape",
+    "kind": "lesson",
+    "questions": 40,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-data-tables-line-plots": {
+    "file": "g2-data-tables-line-plots.html",
+    "title": "Data Collection with Tables and Line Plots: Data Express",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nouns-and-verbs": {
+    "file": "g2-nouns-and-verbs.html",
+    "title": "Grammar Practice: Nouns and Verbs: Word Detectives",
+    "kind": "lesson",
+    "questions": 34,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-parts-of-speech-review": {
+    "file": "g2-parts-of-speech-review.html",
+    "title": "Nouns, Verbs and Adjectives: Parts of Speech Review: Speech Stars",
+    "kind": "lesson",
+    "questions": 33,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-all-about-fog": {
+    "file": "g2-all-about-fog.html",
+    "title": "All About Fog: A Reading Passage: Fog Express",
+    "kind": "lesson",
+    "questions": 42,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-dictionary-guide-words": {
+    "file": "g2-dictionary-guide-words.html",
+    "title": "Dictionary Skills: Guide Words and ABC Order: Dictionary Tower",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-phonics-escape-room": {
+    "file": "g2-phonics-escape-room.html",
+    "title": "Phonics Escape Room: Spelling Review",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-us-symbols": {
+    "file": "g2-us-symbols.html",
+    "title": "U.S. Symbols Word Match",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-math-171-180-set-1": {
+    "file": "g2-nwea-math-171-180-set-1.html",
+    "title": "NWEA Math Review RIT 171–180 (Set 1): MAP Prep",
+    "kind": "lesson",
+    "questions": 51,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-math-171-180-set-2": {
+    "file": "g2-nwea-math-171-180-set-2.html",
+    "title": "NWEA Math Review RIT 171–180 (Set 2): MAP Prep",
+    "kind": "lesson",
+    "questions": 51,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-math-171-180-set-3": {
+    "file": "g2-nwea-math-171-180-set-3.html",
+    "title": "NWEA Math Review RIT 171–180 (Set 3): MAP Prep",
+    "kind": "lesson",
+    "questions": 51,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-math-171-180-set-4": {
+    "file": "g2-nwea-math-171-180-set-4.html",
+    "title": "NWEA Math Review RIT 171–180 (Set 4): MAP Prep",
+    "kind": "lesson",
+    "questions": 51,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-math-171-180-set-5": {
+    "file": "g2-nwea-math-171-180-set-5.html",
+    "title": "NWEA Math Review RIT 171–180 (Set 5): MAP Prep",
+    "kind": "lesson",
+    "questions": 51,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-second-grade-moy-review": {
+    "file": "g2-second-grade-moy-review.html",
+    "title": "Second Grade Middle-of-Year Review: Mid-Year Review",
+    "kind": "lesson",
+    "questions": 51,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-ela-171-180-set-1": {
+    "file": "g2-nwea-ela-171-180-set-1.html",
+    "title": "NWEA MAP ELA Reading Review RIT 171–180 (Set 1): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-ela-171-180-set-2": {
+    "file": "g2-nwea-ela-171-180-set-2.html",
+    "title": "NWEA MAP ELA Reading Review RIT 171–180 (Set 2): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-ela-171-180-set-3": {
+    "file": "g2-nwea-ela-171-180-set-3.html",
+    "title": "NWEA MAP ELA Reading Review RIT 171–180 (Set 3): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-ela-171-180-set-4": {
+    "file": "g2-nwea-ela-171-180-set-4.html",
+    "title": "NWEA MAP ELA Reading Review RIT 171–180 (Set 4): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g2-nwea-ela-171-180-set-5": {
+    "file": "g2-nwea-ela-171-180-set-5.html",
+    "title": "NWEA MAP ELA Reading Review RIT 171–180 (Set 5): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "2nd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-nwea-ela-191-200-set-1": {
+    "file": "g4-nwea-ela-191-200-set-1.html",
+    "title": "NWEA MAP ELA Reading Review RIT 191–200 (Set 1): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-nwea-ela-191-200-set-2": {
+    "file": "g4-nwea-ela-191-200-set-2.html",
+    "title": "NWEA MAP ELA Reading Review RIT 191–200 (Set 2): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-nwea-ela-191-200-set-3": {
+    "file": "g4-nwea-ela-191-200-set-3.html",
+    "title": "NWEA MAP ELA Reading Review RIT 191–200 (Set 3): MAP Reading",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-ela-grammar-test-prep": {
+    "file": "g4-ela-grammar-test-prep.html",
+    "title": "3rd and 4th Grade ELA Grammar Test Prep: Grammar Prep",
+    "kind": "lesson",
+    "questions": 57,
+    "course": "4th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-1-2": {
+    "file": "novel-among-the-hidden-ch-1-2.html",
+    "title": "Among the Hidden: Chapters 1–2",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-3-4": {
+    "file": "novel-among-the-hidden-ch-3-4.html",
+    "title": "Among the Hidden: Chapters 3–4",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-5-6": {
+    "file": "novel-among-the-hidden-ch-5-6.html",
+    "title": "Among the Hidden: Chapters 5–6",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-7-8": {
+    "file": "novel-among-the-hidden-ch-7-8.html",
+    "title": "Among the Hidden: Chapters 7–8",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-9-10": {
+    "file": "novel-among-the-hidden-ch-9-10.html",
+    "title": "Among the Hidden: Chapters 9–10",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-11-12": {
+    "file": "novel-among-the-hidden-ch-11-12.html",
+    "title": "Among the Hidden: Chapters 11–12",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-13-14": {
+    "file": "novel-among-the-hidden-ch-13-14.html",
+    "title": "Among the Hidden: Chapters 13–14",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-15-16": {
+    "file": "novel-among-the-hidden-ch-15-16.html",
+    "title": "Among the Hidden: Chapters 15–16",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-17-18": {
+    "file": "novel-among-the-hidden-ch-17-18.html",
+    "title": "Among the Hidden: Chapters 17–18",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-19-20": {
+    "file": "novel-among-the-hidden-ch-19-20.html",
+    "title": "Among the Hidden: Chapters 19–20",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-21-22": {
+    "file": "novel-among-the-hidden-ch-21-22.html",
+    "title": "Among the Hidden: Chapters 21–22",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-among-the-hidden-ch-23-24": {
+    "file": "novel-among-the-hidden-ch-23-24.html",
+    "title": "Among the Hidden: Chapters 23–24",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "5th Grade Language Arts",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-5-6": {
+    "file": "novel-city-of-ember-ch-5-6.html",
+    "title": "The City of Ember: Chapters 5–6",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-7": {
+    "file": "novel-city-of-ember-ch-7.html",
+    "title": "The City of Ember: Chapter 7",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-8-9": {
+    "file": "novel-city-of-ember-ch-8-9.html",
+    "title": "The City of Ember: Chapters 8–9",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-10-11": {
+    "file": "novel-city-of-ember-ch-10-11.html",
+    "title": "The City of Ember: Chapters 10–11",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-12-13": {
+    "file": "novel-city-of-ember-ch-12-13.html",
+    "title": "The City of Ember: Chapters 12–13",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-14": {
+    "file": "novel-city-of-ember-ch-14.html",
+    "title": "The City of Ember: Chapter 14",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-15": {
+    "file": "novel-city-of-ember-ch-15.html",
+    "title": "The City of Ember: Chapter 15",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-16-17": {
+    "file": "novel-city-of-ember-ch-16-17.html",
+    "title": "The City of Ember: Chapters 16–17",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-18-19": {
+    "file": "novel-city-of-ember-ch-18-19.html",
+    "title": "The City of Ember: Chapters 18–19",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "novel-city-of-ember-ch-20": {
+    "file": "novel-city-of-ember-ch-20.html",
+    "title": "The City of Ember: Chapter 20",
+    "kind": "lesson",
+    "questions": 29,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g7-multiply-3-by-2-digit": {
+    "file": "g7-multiply-3-by-2-digit.html",
+    "title": "1.1 3-Digit by 2-Digit Multiplication: Product Peak",
+    "kind": "lesson",
+    "questions": 46,
+    "course": "7th Grade Math",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g7-divide-decimals-by-whole": {
+    "file": "g7-divide-decimals-by-whole.html",
+    "title": "1.4 Dividing Decimals by Whole Numbers: Decimal Express",
+    "kind": "lesson",
+    "questions": 46,
+    "course": "7th Grade Math",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g7-rational-expressions-order-ops": {
+    "file": "g7-rational-expressions-order-ops.html",
+    "title": "3.4 Expressions with Fractions and Decimals: Order Escape",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "7th Grade Math",
+    "unit": "",
+    "engine": "quest"
+  },
+  "hist-government-roots-colonization": {
+    "file": "hist-government-roots-colonization.html",
+    "title": "Government Inspiration in Exploration and Colonization: Self-Rule Stars",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "8th Grade History",
+    "unit": "",
+    "engine": "quest"
+  },
+  "hist8-life-in-the-colonies": {
+    "file": "hist8-life-in-the-colonies.html",
+    "title": "1.6 Vocabulary: Life in the Colonies: Colony Trail",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "8th Grade History",
+    "unit": "",
+    "engine": "quest"
+  },
+  "ela-conditional-sentences": {
+    "file": "ela-conditional-sentences.html",
+    "title": "1.9 Conditionals: Complete the Sentence: If-Then Escape",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "10th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "alg1-parts-of-an-expression": {
+    "file": "alg1-parts-of-an-expression.html",
+    "title": "1.1 Identifying Parts of an Expression: Expression Tower",
+    "kind": "lesson",
+    "questions": 39,
+    "course": "Algebra 1",
+    "unit": "",
+    "engine": "quest"
+  },
+  "alg2-add-subtract-polynomials": {
+    "file": "alg2-add-subtract-polynomials.html",
+    "title": "1.3 Operations with Polynomials: Adding and Subtracting: Polynomial Express",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "Algebra 2",
+    "unit": "",
+    "engine": "quest"
+  },
+  "sci6-states-of-matter": {
+    "file": "sci6-states-of-matter.html",
+    "title": "2.4 States of Matter: Matter Stars",
+    "kind": "lesson",
+    "questions": 38,
+    "course": "6th Grade Science",
+    "unit": "",
+    "engine": "quest"
+  },
+  "ela6-mystery-narrative": {
+    "file": "ela6-mystery-narrative.html",
+    "title": "1.5 Detective Mystery Creative Writing: Case Closed",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "6th Grade English",
+    "unit": "",
+    "engine": "quest"
+  },
+  "alg1-comparing-functions": {
+    "file": "alg1-comparing-functions.html",
+    "title": "3.3 Comparing Functions: Function Face-Off",
+    "kind": "lesson",
+    "questions": 45,
+    "course": "Algebra 1",
+    "unit": "",
+    "engine": "quest"
   }
 }
