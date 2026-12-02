@@ -10738,5 +10738,59 @@
     "course": "4th Grade Language Arts",
     "unit": "",
     "engine": "quest"
+  },
+  "math6-8-2-percent-equivalent-ratios": {
+    "file": "math6-8-2-percent-equivalent-ratios.html",
+    "title": "8.2 Percent and Equivalent Ratios: Percent Express",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "6th Grade Math",
+    "unit": "",
+    "engine": "quest"
+  },
+  "math7-6-6-two-step-word-problems": {
+    "file": "math7-6-6-two-step-word-problems.html",
+    "title": "6.6 Solving Word Problems with Two-Step Equations: Equation Heights",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "7th Grade Math",
+    "unit": "",
+    "engine": "quest"
+  },
+  "alg1-4-4-linear-functions-tables": {
+    "file": "alg1-4-4-linear-functions-tables.html",
+    "title": "4.4 Working with Linear Functions in Table Form: Table Stars",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "Algebra 1",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-context-clues": {
+    "file": "g3-context-clues.html",
+    "title": "Context Clues: Clue Line",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g3-area-and-perimeter": {
+    "file": "g3-area-and-perimeter.html",
+    "title": "Area and Perimeter: Measure Builders",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "3rd Grade",
+    "unit": "",
+    "engine": "quest"
+  },
+  "g4-add-subtract-mixed-numbers-word-problems": {
+    "file": "g4-add-subtract-mixed-numbers-word-problems.html",
+    "title": "Add & Subtract Mixed Numbers Word Problems: Mixed Number Escape",
+    "kind": "lesson",
+    "questions": 11,
+    "course": "4th Grade Math",
+    "unit": "",
+    "engine": "quest"
   }
 }
